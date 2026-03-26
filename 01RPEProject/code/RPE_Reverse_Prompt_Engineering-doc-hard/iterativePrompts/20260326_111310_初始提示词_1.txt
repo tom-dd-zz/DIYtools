@@ -1,0 +1,121 @@
+【评分】-1.0000
+============================================================
+tags.
+
+We must ensure the prompt is in Chinese, and only Chinese (no English). No English inside tags.
+
+We need to produce a high-quality prompt that includes guidelines for overall structure, chapters, paragraph format, language style, logical flow. The reference article is about a municipal government service center's 2025 work. It includes sections:
+
+1. 基本情况 (Basic Situation)
+2. 开展的主要工作及取得主要效益 (Main work and benefits) with sub-items 1-5.
+3. 存在的主要问题 (Main problems)
+4. 下一步打算 (Next steps) with sub-items 1-4.
+
+Thus the prompt should instruct AI to produce an article with similar sections: Title, Basic situation, Main work and benefits (with numbered sub-items), Problems, Future plans.
+
+Paragraph format: likely paragraphs with headings, bullet points, etc.
+
+Language style: formal, professional, concise, use of official language, reporting style, etc.
+
+Need to mention overall structure: Title, Introduction, then sections.
+
+Need to include the logical flow: from situation to work to problems to future.
+
+Thus we should produce a Chinese writing prompt.
+
+We also need to consider any specific formatting guidelines: maybe we need to include "一、基本情况", "二、开展的主要工作及取得主要效益", "三、存在的主要问题", "四、下一步打算" as headings, each with subheadings.
+
+Paragraph format: perhaps each subpoint can be a paragraph with a leading phrase or bullet list.
+
+Language style: official, objective, data-driven, "全市..." etc.
+
+Thus produce a prompt that instructs AI to adopt this structure.
+
+Wrap with <PRO> tags.
+
+Now the actual prompt: we can embed placeholders like [标题], [正文] maybe not necessary. But we can instruct: "请按照以下结构撰写文章：标题、导语、一、基本情况、二、主要工作及效益（按1-5点展开）、三、存在的主要问题、四、下一步打算（按1-4点展开）". And "段落格式：每个大点使用‘一、’‘二、’‘三、’‘四、’标记，子点使用‘1.’‘2.’等；每段首行缩进两字符；正文使用正式、客观的公文语言" etc. Provide logical flow: from background, then actions, then problems, then future steps.
+
+The prompt should be clear enough that AI can replicate.
+
+Also include that article should be Chinese only.
+
+Also mention use of data and examples as needed, consistent with style of reference article.
+
+Make sure the prompt includes everything required.
+
+Now we need to produce Chinese text only, within <PRO> tags. No English.
+
+Let's write a thorough prompt.
+
+Potential content:
+
+<PRO>
+**写作提示词**
+
+请按照以下要求撰写一篇关于[单位名称]2025年度工作情况的完整文章。文章必须严格遵循指定的结构、章节顺序、段落格式、语言风格和逻辑脉络，以确保与参考范文在形式和内容上保持一致。
+
+**一、整体结构**
+1. 标题（如：《2025年[单位名称]政务服务工作年度报告》）
+2. 导语/前言（简要概括年度工作背景、指导思想和总体目标，控制在150字左右）
+3. 正文，分为四个主要章节：
+   - 一、基本情况
+   - 二、开展的主要工作及取得主要效益
+   - 三、存在的主要问题
+   - 四、下一步打算
+4. 结语（如有需要，可在“四、下一步打算”结束后加一句简短总结，呼应全文主题）
+
+**二、章节安排与顺序**
+- **一、基本情况**：概述单位性质、上级主管部门、年度工作总体定位，引用《事业单位登记管理暂行条例》及其实施细则等法规依据。
+- **二、开展的主要工作及取得主要效益**：围绕年度重点任务，分点阐述（使用阿拉伯数字1、2、3…），每点包括工作举措和实际成效，尽量量化指标（如业务受理量、群众好评率等）。
+- **三、存在的主要问题**：客观列举1–2个主要短板，说明现状、影响及产生原因，语言要中肯、实事求是。
+- **四、下一步打算**：对应“存在的主要问题”，提出对应的改进措施（使用阿拉伯数字1、2、3…），每条措施包括目标、路径和预期效果。
+
+**三、段落格式**
+- 大章节标题使用“一、”“二、”“三、”“四、”，后面直接跟标题文字，标题前后空一行。
+- 子章节（分点）使用“1.”、“2.”或“（1）”的形式，缩进两字符，段落首行不缩进，正文内容紧接在编号后面。
+- 每段落正文行间距为1.5倍，段后空0.5行；段落内使用标点符号全角，中文顿号、逗号、句号。
+- 如有列表/表格，列表前需加简短说明，列表后紧跟解释性文字。
+- 关键数据（如业务受理量、评价率等）使用粗体或加引号突出。
+
+**四、语言风格**
+- 采用正式、客观、简练的公文语言；避免口语化、夸张比喻。
+- 多用动词短句结构，如“加强……”“推进……”“实现……”等。
+- 体现政务服务的专业性和服务群众的使命感，适当使用“坚持”“落实”“提升”等词汇。
+- 适度引用政策文件、规章制度名称，增强权威性。
+
+**五、逻辑脉络**
+1. **导入**：从宏观背景入手，点明年度工作定位（法规遵循、服务宗旨）。
+2. **展开**：按“基本情况 → 工作举措 → 取得成效 → 存在问题 → 改进措施”顺序层层递进。
+3. **衔接**：每个章节开头可使用承上启下的过渡句，如“在取得上述成效的同时，仍需关注……”；章节之间使用“此外”“与此同时”等关联词保持连贯。
+4. **收束**：最后在“四、下一步打算”结尾用一句概括性语句升华全文，如“以……”为下一年度工作奠定坚实基础。
+
+**写作要求示例（供参照）**
+- 标题：《2025年市政务服务中心工作报告》
+- 导语：2025年，市政务服务中心在市政务办党组的领导下，认真贯彻《事业单位登记管理暂行条例》及其实施细则，按照核准登记的宗旨和业务范围开展活动。
+- 正文各章节格式示例：
+  ```
+  一、基本情况
+  （此处概述单位性质、上级领导、年度工作总体定位）
+
+  二、开展的主要工作及取得主要效益
+  1. 政务服务量质双升。全年线下受理业务超27万件，线上受理超260万件，数字化便捷化水平持续提升…
+  2. 考核管理持续完善。修订完善《窗口和工作人员管理考核办法》…
+  …
+
+  三、存在的主要问题
+  存在问题：综窗实际配置数量不足，现有综窗覆盖的业务领域和办理事项有限，……
+  …
+
+  四、下一步打算
+  1. 科学测算扩容，精准配置综窗资源。结合政务服务大厅空间布局、年度业务办理总量……
+  2. 杜绝折返办理，推动事项全部覆盖。严格按照“应进尽进、能办尽办”原则……
+  3. 健全管理机制，强化窗口规范管理。……
+  4. 加强队伍建设，锻造高素质服务队伍。……
+  ```
+
+**注意事项**
+- 文章必须为全中文，未出现任何英文或非汉字字符（除必要的标点符号）。
+- 所有数据、政策文件名称、工作措施均需依据实际情况进行填充或适度创作，确保信息真实、逻辑自洽。
+- 篇幅控制在2000-3000字左右，层次分明，阅读流畅。
+
+请根据上述提示词，撰写一篇完整的年度工作报告。

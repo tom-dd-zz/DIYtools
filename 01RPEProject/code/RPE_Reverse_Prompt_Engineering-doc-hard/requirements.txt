@@ -1,0 +1,7 @@
+openai>=1.0
+python-docx
+mammoth
+evaluate
+rouge-score
+numpy
+spacy

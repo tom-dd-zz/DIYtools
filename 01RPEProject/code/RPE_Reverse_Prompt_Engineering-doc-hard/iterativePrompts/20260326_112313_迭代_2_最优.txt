@@ -1,0 +1,227 @@
+【评分】0.6622
+============================================================
+<think>
+The user wants to "优化以下中文写作提示词，使其更精准、完整、专业：tags."
+
+They have a reference article about a municipal government service center's 2025 work.
+
+We need to produce a high-quality prompt that instructs the AI to write an article with similar sections.
+
+Constraints: The prompt must be in Chinese only, no English inside tags. Must be wrapped in <PRO> tags.
+
+Thus we need to output <PRO>... Chinese text ...</PRO>.
+
+We need to ensure it's optimized, precise, complete, professional.
+
+We need to incorporate guidelines for overall structure, chapters, paragraph format, language style, logical flow.
+
+Need to mention the sections:
+
+1. 基本情况
+2. 开展的主要工作及取得主要效益 (sub-items 1-5)
+3. 存在的主要问题
+4. 下一步打算 (sub-items 1-4)
+
+Thus the prompt should instruct AI to produce an article with these sections: Title, Basic Situation, Main work and benefits (numbered sub-items), Problems, Future plans (numbered sub-items).
+
+Include paragraph format: maybe heading with "一、", "二、", "三、", "四、", subpoints like "（一）", "1." etc.
+
+Language style: formal, professional, concise, official language, reporting style.
+
+Thus we need to craft a prompt with all that.
+
+We need to be careful not to use English at all.
+
+We need to include some examples of phrasing perhaps.
+
+We need to ensure we are only outputting the prompt, not the article. The user wants the optimized prompt.
+
+Thus we need to output <PRO> and then the prompt.
+
+We must ensure that everything inside <PRO> is Chinese characters only. Possibly we can include numbers and punctuation.
+
+We need to consider the "tags" mention: "tags". The user says "tags." Possibly they want to include tags or something like that. However the user says: "优化以下中文写作提示词，使其更精准、完整、专业：tags." It might be they want a prompt for writing with tags, but maybe not.
+
+But the prompt includes "tags"? Possibly they want to embed tags for formatting. However, the requirement is "We must ensure the prompt is in Chinese, and only Chinese (no English). No English inside tags." They say "No English inside tags." So perhaps they will wrap the final output with <PRO> tags. They want the content inside tags to be Chinese only. So we need to avoid English words like "tag" or "prompt" inside tags. The tags themselves are English: <PRO>. But that is okay as it's tag markup. Inside, we need to avoid English. So the text inside <PRO> must be Chinese characters only.
+
+Thus we need to output something like:
+
+<PRO>
+**写作提示词** ...
+
+But inside we might use "写作提示词". That's Chinese. The asterisks might be okay. But the asterisks are not Chinese but punctuation? They are Latin characters "*". That might be considered English. The user said no English inside tags, meaning no English words inside tags. However, the asterisks might be okay as punctuation, but they are ASCII. Probably acceptable but could be considered English. Safer to avoid asterisks and use Chinese punctuation like "·". We can just use plain Chinese text.
+
+Thus output a block of Chinese text with proper formatting.
+
+We need to incorporate bullet points, numbering, headings, etc. Use Chinese punctuation: "一、", "二、", "1.", "2." etc.
+
+We need to ensure no English characters like "tags", "Prompt", etc.
+
+Thus the final output: <PRO> ... Chinese text ... </PRO>.
+
+We should include the phrase "请按照以下结构撰写文章" and provide the structure.
+
+Thus we need to produce a thorough, precise, professional prompt. Let's craft a version.
+
+We should start with a header: "写作提示词". Then sections: "一、整体要求", "二、文章结构", "三、章节内容要求", "四、段落与格式规范", "五、语言风格与用词要求", "六、逻辑脉络与衔接技巧", "七、示例框架", "八、注意事项".
+
+Each with sub-points.
+
+Make sure it's fully Chinese.
+
+We need to ensure we include mention of the sub-items: for main work, sub-items 1-5; for next steps, sub-items 1-4.
+
+We can mention that each sub-item should be a numbered bullet point under the heading "二、开展的主要工作及取得主要效益" with "1. ...", "2. ...", etc.
+
+We can also mention that sub-items for next steps: "四、下一步打算" with "1. ...", "2. ...", etc.
+
+We can mention to use "（一）" for sub-sub items if needed.
+
+We need to mention the style: official, objective, concise, data-driven.
+
+We need to mention the paragraph format: each heading preceded by a line break, each sub-item indented with two spaces (or Chinese indent), paragraphs have 1.5 line spacing, etc.
+
+We can mention to keep the total length between 2000-3000 characters (or words?), but we can say "约2000-3000字".
+
+Now we need to ensure that the prompt is self-contained and clear enough.
+
+Thus final answer will be a Chinese prompt inside <PRO> tags.
+
+Make sure there are no English words inside. The words "PRO" are part of the tags.
+
+Now I will craft the final answer.
+
+
+</think>
+
+<PRO>
+写作提示词
+
+一、总体要求
+1. 文章为全中文写作，正文仅使用汉字、中文标点及阿拉伯数字，禁止出现任何英文单词、短语或符号（除必要的标点外）。
+2. 文章应围绕“2025年度[单位名称]政务服务工作”进行撰写，结构严谨、层次分明、语言正式、内容真实、数据准确。
+3. 文章篇幅控制在2000‑3000字之间，段落清晰，阅读流畅。
+
+二、文章结构与章节顺序
+1. 标题（如：《2025年[单位名称]政务服务工作年度报告》）。
+2. 导语/前言（约150字），简要概述年度工作背景、指导思想和总体目标。
+3. 正文分为四个主要章节，顺序如下：
+   - 一、基本情况
+   - 二、开展的主要工作及取得主要效益
+   - 三、存在的主要问题
+   - 四、下一步打算
+4. 结语（如需），可在“四、下一步打算”结束后加一句概括性收束，呼应全文主题。
+
+三、章节内容要点
+
+1. 一、基本情况
+   - 简述单位性质、上级主管部门、登记注册的法规依据（《事业单位登记管理暂行条例》及其《实施细则》）。
+   - 交代年度工作定位、总体思路和核心任务，突出政务服务中心的职能定位。
+
+2. 二、开展的主要工作及取得主要效益
+   - 使用阿拉伯数字1‑5列出主要工作事项，每项包含“工作举措”和“取得效益”两个子点。
+   - 工作举措要具体、可操作；取得效益应量化，如业务受理量、群众好评率、办理时效提升等。
+   - 示例格式：
+     1. **深化“一窗受理、一次办理”改革**  
+        - 举措：整合窗口资源，实现跨部门业务“一窗受理”。  
+        - 效益：全年线下受理业务超过27万件，线上受理超260万件，平均办理时长缩短30%。
+     2. **完善政务服务考核机制**  
+        - 举措：修订《窗口和工作人员管理考核办法》。  
+        - 效益：窗口服务质量评分提升至92分，群众满意度达98%。
+     …（其余3项同理）
+
+3. 三、存在的主要问题
+   - 客观列举1‑2个主要短板，说明现状、影响及产生原因。
+   - 使用“存在问题：”或“主要不足：”等提示词，语言中肯、实事求是，避免夸大。
+
+4. 四、下一步打算
+   - 使用阿拉伯数字1‑4列出改进措施，每项包括“目标”“路径”和“预期效果”。
+   - 措施要针对“三、存在的主要问题”提出对应解决方案，形成闭环。
+   - 示例格式：
+     1. **科学测算扩容，精准配置综窗资源**  
+        - 目标：在2026年实现综窗覆盖全部重点业务。  
+        - 路径：结合业务办理总量与峰值分析，重新划定窗口布局。  
+        - 预期效果：综窗日均办理能力提升20%。
+     2. **杜绝折返办理，推动事项全部覆盖**  
+        - 目标：实现“应进尽进、能办尽办”。  
+        - 路径：梳理事项清单，补齐缺失事项，配套流程再造。  
+        - 预期效果：折返率下降至5%以下。
+     …（其余2项同理）
+
+四、段落与格式规范
+1. 大章节标题使用“一、”“二、”“三、”“四、”，标题前后各空一行。
+2. 子章节（分点）使用“1.”、“2.”或“（1）”“（2）”的形式，缩进两字符，段落首行不缩进，正文紧接在编号后面。
+3. 正文中出现关键数据时使用粗体或加引号突出，例如：“全年受理业务**27万件**”“群众好评率**98%**”。
+4. 行间距为1.5倍，段后空0.5行，段落内使用全角标点（，。；：）等。
+5. 如有列表或表格，列表前加简短说明，列表后紧跟解释性文字。
+
+五、语言风格与用词要求
+1. 采用正式、客观、简练的公文语言，避免口语化、夸张比喻。
+2. 动词短句结构为主，如“加强…”“推进…”“实现…”，体现政务服务的专业性和使命感。
+3. 适当引用政策文件、规章制度名称，增强权威性，例如：“依据《事业单位登记管理暂行条例》第六条规定”。
+4. 用词统一、精准，如“政务服务中心”“业务办理”“群众满意度”等专业术语保持一致。
+
+六、逻辑脉络与衔接技巧
+1. **导入**：从宏观背景入手，点明年度工作定位（法规遵循、服务宗旨）。
+2. **展开**：按照“基本情况 → 工作举措 → 取得成效 → 存在问题 → 改进措施”层层递进，确保每一步都有事实和数据支撑。
+3. **衔接**：每个章节开头可使用承上启下的过渡句，例如：“在取得上述成效的同时，仍需关注……”。章节之间使用“此外”“与此同时”等关联词保持连贯。
+4. **收束**：在“四、下一步打算”结尾用一句概括性语句升华全文，例如：“以创新驱动、流程再造为契机，全面提升政务服务水平，为实现‘智慧政务、便民服务’奠定坚实基础。”
+
+七、示例框架（仅供参考）
+```
+《2025年[单位名称]政务服务工作年度报告》
+
+导语：2025年，市政务服务中心在市政务办党组的坚强领导下，深入贯彻《事业单位登记管理暂行条例》及其《实施细则》，坚持“以人民为中心”的服务理念，全面推进政务服务标准化、便民化、数字化。
+
+一、基本情况
+（概述单位性质、上级部门、年度工作定位）
+
+二、开展的主要工作及取得主要效益
+1. 深化“一窗受理、一次办理”改革  
+   - 举措：……  
+   - 效益：……  
+2. 完善政务服务考核机制  
+   - 举措：……  
+   - 效益：……  
+3. 推进“互联网+政务服务”平台升级  
+   - 举措：……  
+   - 效益：……  
+4. 加强窗口人员业务培训与素质提升  
+   - 举措：……  
+   - 效益：……  
+5. 拓展自助服务终端覆盖范围  
+   - 举措：……  
+   - 效益：……  
+
+三、存在的主要问题
+存在问题：①综窗实际配置数量不足，业务覆盖有限；②部分事项办理流程仍显冗长，导致群众折返办理。
+
+四、下一步打算
+1. 科学测算扩容，精准配置综窗资源  
+   - 目标：……  
+   - 路径：……  
+   - 预期效果：……  
+2. 杜绝折返办理，推动事项全部覆盖  
+   - 目标：……  
+   - 路径：……  
+   - 预期效果：……  
+3. 健全管理机制，强化窗口规范管理  
+   - 目标：……  
+   - 路径：……  
+   - 预期效果：……  
+4. 加强队伍建设，锻造高素质服务队伍  
+   - 目标：……  
+   - 路径：……  
+   - 预期效果：……  
+
+结语：以深化改革为动力，以群众需求为导向，持续提升政务服务质量，努力建设人民满意的服务型政府。
+```
+
+八、注意事项
+- 所有数据、政策文件名称、工作措施均应依据实际情况填充或适度创作，确保信息真实、逻辑自洽。
+- 文章中出现的单位名称、时间、指标等占位符（如“[单位名称]”）请在实际写作时替换为具体信息。
+- 严格遵守“一、二、三、四”章节标记及“1、2、3、4”分点编号规则，保持格式统一。
+- 请在完成正文后自行检查，确保全文无英文单词、无乱码、无标点错误。
+
+请依据上述提示词，撰写一篇完整的年度工作报告。
+</PRO>
